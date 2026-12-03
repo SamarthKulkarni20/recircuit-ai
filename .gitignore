@@ -1,0 +1,55 @@
+# Python environments and generated caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets and local IDE settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.cursor/
+*.pem
+*.key
+
+# Dataset, trained artifacts, private analyses and generated reports
+/data/
+/exports/
+/models/
+/sample_images/
+/outputs/
+/db/
+/evaluation/
+/reports/
+/runs/
+/backups/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.sqlite-*
+*.sqlite3-*
+*.zip
+*.7z
+*.tar.gz
+*.log
+*_backup.py
+*_before_*.py
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,11 @@
+ultralytics==8.4.223
+streamlit
+opencv-python
+Pillow
+pandas
+numpy
+matplotlib
+plotly
+reportlab
+PyYAML
+pytest
